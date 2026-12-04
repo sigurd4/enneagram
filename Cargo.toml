@@ -6,7 +6,7 @@ license = "GPL-3.0"
 description = "A digital enneagram"
 repository = "https://github.com/sigurd4/enneagram"
 keywords = ["enneagram", "personality", "psychology", "occult", "enneatype"]
-categories = ["algorithms", "mathematics"]
+categories = ["algorithms", "mathematics", "command-line-interface"]
 
 [features]
 default = ["artwork", "pivot", "presets"]
