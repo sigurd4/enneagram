@@ -154,6 +154,8 @@ struct Program
     expectation: Option<Expectation>
 }
 
+
+
 impl Program
 {
     pub fn run(self) -> Result<(), ExpectationError>
@@ -290,6 +292,10 @@ impl Program
         }
         else if let Some(flag_str) = argument.strip_prefix("-")
         {
+            if flag_str.is_empty()
+            {
+                return Err(ArgumentError::ExpectedFlag)
+            }
             for flag_char in flag_str.chars()
             {
                 let flag = match flag_char
